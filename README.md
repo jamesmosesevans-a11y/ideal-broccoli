@@ -1,1 +1,4 @@
-# ideal-broccoli
+# ideal-broccoli 
+# read me 
+
+# formation 
